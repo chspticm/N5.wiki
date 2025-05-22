@@ -7,7 +7,7 @@ Describe, exemplify, and implement appropriately the following
 - [Real](https://github.com/chspticm/N5/wiki/Real) numeric (float)
 	
 ### Data Structures
-- String (str)
+- [String](https://github.com/chspticm/N5/wiki/String) (str)
 - 1-D arrays ( [ ] )
 
 ## Implementation (computational constructs)	
