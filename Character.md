@@ -5,6 +5,11 @@ In some programming languages a [Character data type](https://www.w3schools.com/
 
 In Python we can use a string to store a single alphanumeric value.
 
-A character can be assigned `initial = 'A'`
+A character is assigned using quote marks
+
+- `initial = 'A'`
+- `grade = 'F'`
+- `answer = 'C'`
+
 
 
