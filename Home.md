@@ -1,8 +1,8 @@
 ## Implementation (data types and structures)	
 Describe, exemplify, and implement appropriately the following 
 ### Data Types
-- [character](https://github.com/chspticm/N5/wiki/Character)
-- Boolean (True/False)
+- [Character](https://github.com/chspticm/N5/wiki/Character)
+- [Boolean](https://github.com/chspticm/N5/wiki/Boolean) (True/False)
 - Integer numeric (int)
 - Real numeric (float)
 	
