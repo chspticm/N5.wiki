@@ -4,7 +4,7 @@ Describe, exemplify, and implement appropriately the following
 - [Character](https://github.com/chspticm/N5/wiki/Character)
 - [Boolean](https://github.com/chspticm/N5/wiki/Boolean) (True/False)
 - [Integer](https://github.com/chspticm/N5/wiki/Integer) numeric (int)
-- Real numeric (float)
+- [Real](https://github.com/chspticm/N5/wiki/Real) numeric (float)
 	
 ### Data Structures
 - String (str)
