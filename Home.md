@@ -3,7 +3,7 @@ Describe, exemplify, and implement appropriately the following
 ### Data Types
 - [Character](https://github.com/chspticm/N5/wiki/Character)
 - [Boolean](https://github.com/chspticm/N5/wiki/Boolean) (True/False)
-- Integer numeric (int)
+- [Integer](https://github.com/chspticm/N5/wiki/Integer) numeric (int)
 - Real numeric (float)
 	
 ### Data Structures
